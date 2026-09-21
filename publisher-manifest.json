@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "32b6ac690671b4e237d6906a",
+  "owner": "euqqmbpu",
+  "repo": "page-3fac88285d7516984ae32e69",
+  "title": "阶梯云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3fac88285d7516984ae32e69",
+      "a": "阶梯云",
+      "b": "2027官方最新地址导航",
+      "entity": "阶梯云",
+      "brand": "阶梯云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6e32b1f86b57311cf775c45bb1930733d2a1352ad01831706d63dcdf12bfb09b",
+      "content": {
+        "primary_entity": "阶梯云",
+        "keyword1": "阶梯云",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，各平台配置方式不同。",
+          "AI_CLIENTS_TITLE": "客户端与设备匹配",
+          "AI_CLOSING_TEXT": "理清设备数量与流量需求，再对照套餐表选一档即可。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺",
+          "AI_DESCRIPTION": "，阶梯云提供多档订阅方案，基础版适合轻量浏览，旗舰版侧重流媒体与游戏加速，团队版面向多设备协作场景。",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度和订阅周期三个角度挑套餐。",
+          "AI_FEATURES_TITLE": "套餐选择与配置要点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB流量，支持3台设备；旗舰版300GB、5台设备；团队版1000GB、20台设备，按实际联网设备数选择。",
+          "AI_FEATURE_TEXT_2": "旗舰版采用 IPLC 专线并优化游戏加速，适合对延迟敏感的场景；团队版提供 VIP 高带宽节点，适合多人协同。",
+          "AI_FEATURE_TEXT_3": "月付适合短期试用，年付折算更省，如基础版年付150元、旗舰版年付350元、团队版年付850元，按使用周期决定。",
+          "AI_FEATURE_TITLE_1": "按设备数量选档",
+          "AI_FEATURE_TITLE_2": "看线路与场景",
+          "AI_FEATURE_TITLE_3": "比较月付与年付",
+          "AI_GUIDE_INTRO": "三步完成从选服务到配置订阅。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "阶梯云提供基础版、旗舰版和团队版三档订阅，分别覆盖少量设备、流媒体游戏加速及多设备协作需求，可按流量和在线设备数灵活选择月付或年付。",
+          "AI_HERO_SUBTITLE": "多档订阅，按设备与流量挑",
+          "AI_HIGHLIGHT_1": "基础版月付15元，含100GB流量",
+          "AI_HIGHLIGHT_2": "旗舰版月付35元，IPLC专线",
+          "AI_HIGHLIGHT_3": "团队版月付85元，支持20台设备",
+          "AI_PLANS_INTRO": "基础版、旗舰版、团队版在流量、设备数和线路等级上逐档提升，年付可节省两个月左右费用。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "先确认常用设备数量和每月大致流量，对照基础版、旗舰版、团队版选取匹配档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，包括客户端系统版本和同时在线设备上限。",
+          "AI_STEP_TEXT_3": "按对应客户端的配置文档导入订阅信息，完成节点选择后开始使用。",
+          "AI_STEP_TITLE_1": "选定套餐档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "按客户端配置订阅",
+          "AI_VISUAL_TITLE": "阶梯云订阅套餐",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "阶梯云三档套餐主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "区别在月流量、设备数量和线路。基础版 100GB 流量支持 3 台设备；旗舰版 300GB 流量支持 5 台设备并含 IPLC 专线；团队版 1000GB 流量支持 20 台设备，适合多设备高流量使用。",
+          "AI_FAQ_QUESTION_2": "一台订阅可以同时登录多台设备吗？",
+          "AI_FAQ_ANSWER_2": "各套餐有对应的同时在线设备数量：基础版 3 台，旗舰版 5 台，团队版 20 台。超出数量可能导致其他设备下线，建议按实际设备数选择档位。",
+          "AI_FAQ_QUESTION_3": "月付和年付价格差多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付 ¥15、年付 ¥150；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。年付相当于按月价格计算整体更划算，适合确定长期使用的用户。",
+          "AI_FAQ_QUESTION_4": "订阅信息怎么导入客户端？",
+          "AI_FAQ_ANSWER_4": "先在所选套餐页面获取订阅信息，再打开对应设备客户端，参照客户端文档中的导入说明粘贴或扫描订阅内容，保存后即可连接。不同客户端操作路径略有差异。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、支持 20 台设备在线，并配有 VIP 高带宽节点和定制路由，适合多人协作或设备较多的团队使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "geimqci.cn",
+    "host": "geimqci.cn"
+  },
+  "file_hashes": {
+    "index.html": "b329ec41752084a4a8f7a4d419850e30860115098dc18e526c8d492cfbecf863",
+    "sitemap.xml": "707c922a2bbb6442b0b3e84b732c05c6888afa286f64a7db0e4e3bdf1df2dc97",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "46d2f8b6c70504d67bfc9aace5e628ef56bc6834435043c2a842c279b661f8b5",
+    "robots.txt": "321fd63f2de19793dbc1c1afef39bfd4073513c7513bf5075b5e5d26132b62bc",
+    "86312bd9ba45c23f2b92fd9bf15bd44b.txt": "41f288185c5cf461422fbec55bf6184ce9dc8f49a6bd061214c6c313263aa8d9"
+  },
+  "revision": "053ce733a3ec4e4fa961095f41d1bc5c0c2ad0b6b22838a1f4f7ae5b9b16e775"
+}
